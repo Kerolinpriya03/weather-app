@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/weather-app/static/css/main.b266d82e.css",
+    "main.js": "/weather-app/static/js/main.3108d19f.js",
+    "index.html": "/weather-app/index.html",
+    "main.b266d82e.css.map": "/weather-app/static/css/main.b266d82e.css.map",
+    "main.3108d19f.js.map": "/weather-app/static/js/main.3108d19f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b266d82e.css",
+    "static/js/main.3108d19f.js"
+  ]
+}
